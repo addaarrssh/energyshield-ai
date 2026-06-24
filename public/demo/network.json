@@ -1,0 +1,54 @@
+{
+  "metadata": {
+    "dataset_name": "EnergyShield MVP network snapshot",
+    "as_of": "2026-06-24",
+    "scope": "Six representative Indian coastal refinery nodes, three Phase-I SPR sites, and seven alternative supply options",
+    "disclosure": "Refinery and SPR capacities are sourced. Exposure, availability, draw rates, costs, assays, and transit times are explicit hackathon assumptions."
+  },
+  "national_context": {
+    "crude_imports_kbpd": 4500,
+    "hormuz_exposure_share": 0.45,
+    "installed_refining_capacity_mmtpa": 258.116
+  },
+  "chokepoints": [
+    {"id": "hormuz", "name": "Strait of Hormuz", "lat": 26.57, "lon": 56.25, "flow_mbd_1h25": 20.9},
+    {"id": "bab-el-mandeb", "name": "Bab el-Mandeb", "lat": 12.58, "lon": 43.33, "flow_mbd_1h25": 4.2},
+    {"id": "malacca", "name": "Strait of Malacca", "lat": 2.5, "lon": 101.4, "flow_mbd_1h25": 23.2}
+  ],
+  "ports": [
+    {"id": "sikka", "name": "Sikka/Jamnagar", "lat": 22.42, "lon": 69.83},
+    {"id": "vadinar-port", "name": "Vadinar", "lat": 22.49, "lon": 69.70},
+    {"id": "mangalore-port", "name": "New Mangalore", "lat": 12.92, "lon": 74.80},
+    {"id": "kochi-port", "name": "Kochi", "lat": 9.96, "lon": 76.24},
+    {"id": "paradip-port", "name": "Paradip", "lat": 20.26, "lon": 86.68},
+    {"id": "vizag-port", "name": "Visakhapatnam", "lat": 17.69, "lon": 83.28}
+  ],
+  "refineries": [
+    {"id": "jamnagar", "name": "Jamnagar complex", "company": "Reliance Industries", "lat": 22.34, "lon": 69.84, "capacity_mmtpa": 68.2, "baseline_demand_kbpd": 1260, "hormuz_exposure_share": 0.40, "inventory_days": 22, "api_min": 20, "api_max": 43, "sulfur_max": 3.5},
+    {"id": "vadinar", "name": "Vadinar", "company": "Nayara Energy", "lat": 22.40, "lon": 69.73, "capacity_mmtpa": 20.0, "baseline_demand_kbpd": 369, "hormuz_exposure_share": 0.48, "inventory_days": 20, "api_min": 22, "api_max": 40, "sulfur_max": 3.2},
+    {"id": "mangalore", "name": "Mangalore", "company": "MRPL", "lat": 12.98, "lon": 74.82, "capacity_mmtpa": 15.0, "baseline_demand_kbpd": 277, "hormuz_exposure_share": 0.55, "inventory_days": 18, "api_min": 24, "api_max": 40, "sulfur_max": 2.8},
+    {"id": "kochi", "name": "Kochi", "company": "BPCL", "lat": 10.05, "lon": 76.32, "capacity_mmtpa": 15.5, "baseline_demand_kbpd": 286, "hormuz_exposure_share": 0.55, "inventory_days": 19, "api_min": 25, "api_max": 42, "sulfur_max": 2.5},
+    {"id": "paradip", "name": "Paradip", "company": "Indian Oil", "lat": 20.28, "lon": 86.61, "capacity_mmtpa": 15.0, "baseline_demand_kbpd": 277, "hormuz_exposure_share": 0.38, "inventory_days": 24, "api_min": 22, "api_max": 39, "sulfur_max": 3.0},
+    {"id": "visakhapatnam", "name": "Visakhapatnam", "company": "HPCL", "lat": 17.69, "lon": 83.23, "capacity_mmtpa": 15.0, "baseline_demand_kbpd": 277, "hormuz_exposure_share": 0.38, "inventory_days": 21, "api_min": 24, "api_max": 42, "sulfur_max": 2.8}
+  ],
+  "spr_sites": [
+    {"id": "spr-visakhapatnam", "name": "Visakhapatnam SPR", "lat": 17.72, "lon": 83.22, "capacity_mmt": 1.33, "available_fraction_assumption": 0.80, "max_draw_kbpd": 150, "connected_refineries": ["visakhapatnam", "paradip"]},
+    {"id": "spr-mangalore", "name": "Mangalore SPR", "lat": 12.97, "lon": 74.86, "capacity_mmt": 1.20, "available_fraction_assumption": 0.80, "max_draw_kbpd": 170, "connected_refineries": ["mangalore", "kochi"]},
+    {"id": "spr-padur", "name": "Padur SPR", "lat": 13.20, "lon": 74.75, "capacity_mmt": 2.50, "available_fraction_assumption": 0.80, "max_draw_kbpd": 240, "connected_refineries": ["mangalore", "kochi", "jamnagar", "vadinar"]}
+  ],
+  "alternative_suppliers": [
+    {"id": "nigeria", "name": "Nigeria", "origin": "Bonny terminal", "lat": 4.43, "lon": 7.17, "crude_grade": "Bonny Light", "api_gravity": 35.4, "sulfur_pct": 0.14, "available_kbpd": 220, "incremental_cost_usd_per_bbl": 3.10, "eta_days": 13, "route_risk": 24, "reliability": 74},
+    {"id": "usa", "name": "United States", "origin": "US Gulf Coast", "lat": 29.27, "lon": -94.80, "crude_grade": "WTI Midland", "api_gravity": 40.0, "sulfur_pct": 0.34, "available_kbpd": 280, "incremental_cost_usd_per_bbl": 4.35, "eta_days": 25, "route_risk": 18, "reliability": 88},
+    {"id": "brazil", "name": "Brazil", "origin": "Santos Basin", "lat": -24.40, "lon": -43.60, "crude_grade": "Lula", "api_gravity": 28.5, "sulfur_pct": 0.35, "available_kbpd": 180, "incremental_cost_usd_per_bbl": 3.60, "eta_days": 19, "route_risk": 20, "reliability": 82},
+    {"id": "guyana", "name": "Guyana", "origin": "Stabroek Block", "lat": 7.40, "lon": -57.10, "crude_grade": "Liza", "api_gravity": 32.1, "sulfur_pct": 0.58, "available_kbpd": 120, "incremental_cost_usd_per_bbl": 3.85, "eta_days": 21, "route_risk": 19, "reliability": 79},
+    {"id": "russia", "name": "Russia", "origin": "Primorsk", "lat": 60.37, "lon": 28.60, "crude_grade": "Urals", "api_gravity": 31.5, "sulfur_pct": 1.48, "available_kbpd": 200, "incremental_cost_usd_per_bbl": 2.70, "eta_days": 16, "route_risk": 48, "reliability": 68},
+    {"id": "saudi-bypass", "name": "Saudi Arabia (East-West bypass)", "origin": "Yanbu", "lat": 24.09, "lon": 38.06, "crude_grade": "Arab Light", "api_gravity": 33.0, "sulfur_pct": 1.77, "available_kbpd": 200, "incremental_cost_usd_per_bbl": 1.65, "eta_days": 7, "route_risk": 34, "reliability": 86},
+    {"id": "uae-bypass", "name": "UAE (Fujairah bypass)", "origin": "Fujairah", "lat": 25.13, "lon": 56.34, "crude_grade": "Murban", "api_gravity": 40.5, "sulfur_pct": 0.78, "available_kbpd": 150, "incremental_cost_usd_per_bbl": 1.90, "eta_days": 4, "route_risk": 31, "reliability": 90}
+  ],
+  "model_defaults": {
+    "baseline_inventory_days": 24,
+    "spr_bridge_days": 7,
+    "spr_handling_cost_usd_per_bbl": 0.35,
+    "ad_hoc_spot_premium_usd_per_bbl": 7.50
+  }
+}

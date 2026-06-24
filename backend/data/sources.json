@@ -1,0 +1,75 @@
+{
+  "as_of": "2026-06-24",
+  "sources": [
+    {
+      "id": "eia-hormuz-2026",
+      "type": "Observed",
+      "publisher": "U.S. Energy Information Administration",
+      "title": "World Oil Transit Chokepoints - Strait of Hormuz",
+      "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints",
+      "published": "2026-03",
+      "supports": "20.9 million b/d through Hormuz in 1H25 and 4.7 million b/d of Saudi/UAE bypass pipeline capacity",
+      "reliability": "High"
+    },
+    {
+      "id": "eia-india-2025",
+      "type": "Observed",
+      "publisher": "U.S. Energy Information Administration",
+      "title": "Country Analysis Brief: India",
+      "url": "https://www.eia.gov/international/analysis/country/IND",
+      "published": "2025-02-06",
+      "supports": "India imported 4.5 million b/d of crude and condensate in 2023; Middle East supplied roughly 45%",
+      "reliability": "High"
+    },
+    {
+      "id": "ppac-refineries-2026",
+      "type": "Observed",
+      "publisher": "Petroleum Planning & Analysis Cell, Government of India",
+      "title": "Installed Refining Capacity as of 1 April 2025",
+      "url": "https://ppac.gov.in/infrastructure/installed-refinery-capacity",
+      "published": "2026-06-23",
+      "supports": "Refinery-level installed capacity and 258.116 MMT/year national total",
+      "reliability": "High"
+    },
+    {
+      "id": "isprl-about",
+      "type": "Observed",
+      "publisher": "Indian Strategic Petroleum Reserves Limited",
+      "title": "Phase-I Strategic Crude Storage",
+      "url": "https://www.isprlindia.com/aboutus.asp",
+      "published": "2026-06-13",
+      "supports": "Three commissioned Phase-I locations and 5.03 MMT total capacity",
+      "reliability": "High"
+    },
+    {
+      "id": "isprl-annual-2024",
+      "type": "Observed",
+      "publisher": "Indian Strategic Petroleum Reserves Limited",
+      "title": "Annual Report 2023-24",
+      "url": "https://isprlindia.com/downloads/annual-reports/ISPRL_Annual-Report_2023-24_HIndi-English-Final.pdf",
+      "published": "2024",
+      "supports": "Padur storage capacity of 2.5 MMT",
+      "reliability": "High"
+    },
+    {
+      "id": "challenge-q2",
+      "type": "Observed",
+      "publisher": "ET AI Hackathon 2026",
+      "title": "Problem Statement 2",
+      "url": "https://d8it4huxumps7.cloudfront.net/uploads/submissions_case/6a38ce305640d_ET_AI_Hackathon_2026_Problem_Statements.pdf",
+      "published": "2026-06-12",
+      "supports": "Challenge scope and stated 40-45% Hormuz exposure range",
+      "reliability": "High"
+    },
+    {
+      "id": "scenario-assumptions",
+      "type": "Assumption",
+      "publisher": "EnergyShield AI team",
+      "title": "MVP scenario assumptions v0.1",
+      "url": "/docs/MODEL_CARD.md",
+      "published": "2026-06-24",
+      "supports": "Refinery exposure, alternative availability, assays, premiums, transit times, storage fill and draw rates",
+      "reliability": "Medium"
+    }
+  ]
+}

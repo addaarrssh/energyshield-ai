@@ -1,0 +1,11 @@
+{
+  "as_of": "2026-06-24T09:15:00+05:30",
+  "mode": "deterministic demo fixture",
+  "signals": [
+    {"id": "sig-ais-delay", "type": "AIS", "title": "Gulf tanker delays", "change": "+48% vs 7-day baseline", "severity": "high", "confidence": 86, "status": "simulated"},
+    {"id": "sig-insurance", "type": "Market", "title": "War-risk insurance premium", "change": "+210% vs 7-day baseline", "severity": "high", "confidence": 82, "status": "simulated"},
+    {"id": "sig-diversion", "type": "AIS", "title": "Vessel course diversions", "change": "+37% vs 7-day baseline", "severity": "medium", "confidence": 76, "status": "simulated"},
+    {"id": "sig-dark", "type": "AIS", "title": "AIS dark activity", "change": "+28% vs 7-day baseline", "severity": "medium", "confidence": 63, "status": "simulated"},
+    {"id": "sig-brent", "type": "Market", "title": "Brent stress signal", "change": "+8.4% in 48 hours", "severity": "medium", "confidence": 71, "status": "simulated"}
+  ]
+}
